@@ -76,9 +76,6 @@ PROCX was developed while working on **operating systems and system programming 
 
 One of the most useful parts of the project was moving beyond regular application-level programming and working directly with Linux process mechanisms. It provided hands-on experience with C at the system level and helped connect operating system concepts with their actual implementation.
 
----
 
-### 👩‍💻 Author
 
-**Özlem Öztürk**
-Computer Engineering Student
+
